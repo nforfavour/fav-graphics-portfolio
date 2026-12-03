@@ -2,7 +2,7 @@
 
 # ✦ Fav Graphics
 
-**Bold visuals. Clean branding. Designs that get remembered.**
+**CREATE - CONNECT - GROW**
 
 [![Status](https://img.shields.io/badge/status-in%20development-ff00d4?style=for-the-badge)](#roadmap)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#tech-stack)
@@ -105,7 +105,7 @@ This is a personal brand project, but suggestions are welcome. If you spot a bug
 **Nfor Divine Favour Nfor**
 Founder, Fav Graphics
 
-- GitHub: [@your-username](https://github.com/nforfavour)
+- GitHub: [@nforfavour](https://github.com/nforfavour)
 
 ## 📄 License
 
