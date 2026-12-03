@@ -48,7 +48,7 @@ fav-graphics-portfolio/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/fav-graphics-portfolio.git
+git clone https://github.com/<nforfavour>/fav-graphics-portfolio.git
 
 # 2. Move into the project folder
 cd fav-graphics-portfolio
@@ -66,7 +66,7 @@ You can also use the **Live Server** extension in VS Code for automatic reloadin
 1. Push the project to GitHub
 2. Go to **Settings → Pages**
 3. Under **Source**, choose the `main` branch and the `/ (root)` folder
-4. Save, and your site will be live at `https://<your-username>.github.io/fav-graphics-portfolio/`
+4. Save, and your site will be live at `https://nforfavour>.github.io/fav-graphics-portfolio/`
 
 ## 🎨 Customization
 
